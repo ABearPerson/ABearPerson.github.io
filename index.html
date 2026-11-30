@@ -58,6 +58,8 @@
     .authors { font-size: 13px; line-height: 1.8; color: var(--muted); margin: 4px 0 6px; }
     .authors strong { color: var(--ink); }
     .venue { font-size: 13px; font-style: italic; color: var(--accent); margin: 0; }
+    .work-entry + .work-entry { margin-top: 26px; padding-top: 26px; border-top: 1px solid var(--line); }
+    .work-entry > .teaching-role:last-child { margin-bottom: 0; }
     .teaching-role { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 5px 18px; margin-bottom: 18px; }
     .teaching-role h3 { margin: 0; }
     .teaching-role span { color: var(--muted); font-size: 13px; }
@@ -120,7 +122,7 @@
       <ul>
         <li><a href="#about">About</a></li>
         <li><a href="#publications">Publications</a></li>
-        <li><a href="#teaching">Teaching</a></li>
+        <li><a href="#teaching">Work experience</a></li>
         <li><a href="#awards">Awards</a></li>
       </ul>
     </nav>
@@ -129,7 +131,7 @@
       <section id="about" aria-labelledby="about-title">
         <h2 id="about-title">About me</h2>
         <div class="bio">
-          <p>I am a PhD candidate at the National University of Singapore (NUS), advised by <a href="https://www.comp.nus.edu.sg/~lijl/">Jialin Li</a>. I also served as a full-time teaching assistant at NUS from 2021 to early 2026.</p>
+          <p>I am a PhD candidate at the National University of Singapore (NUS), advised by <a href="https://www.comp.nus.edu.sg/~lijl/">Jialin Li</a>. I also served as a full-time teaching assistant at NUS from 2021 to July 2026.</p>
           <p>I previously earned a bachelor’s degree in Computer Science (Information Security) with First Class Honours from NUS. My final-year project was co-advised by <a href="https://netsp.kaist.ac.kr/people">Min Suk Kang</a> and <a href="https://www.dinil.net/home">Dinil Mon Divakaran</a>.</p>
           <p>My research to date has focused on Byzantine fault-tolerant algorithms and protocols. I remain interested in this area and in finding practical applications for theoretical cryptography. I am also keen to explore new topics and take on new challenges. If you are interested in working together, feel free to reach out! 🙂</p>
         </div>
@@ -175,18 +177,26 @@
       </section>
 
       <section id="teaching" aria-labelledby="teaching-title">
-        <h2 id="teaching-title">Teaching experience</h2>
-        <div class="teaching-role">
-          <h3>Full-time teaching assistant · NUS</h3>
-          <span>2021–2026</span>
-        </div>
-        <ul class="courses">
-          <li><strong>CS2105:</strong> Introduction to Computer Networks</li>
-          <li><strong>CS2100:</strong> Computer Organisation</li>
-        </ul>
-        <div class="teaching-notes">
-          <p>Average teaching evaluation score: <strong>4.8 / 5</strong> <span class="benchmark">(School average: 4.2 / 5)</span></p>
-        </div>
+        <h2 id="teaching-title">Work experience</h2>
+        <article class="work-entry">
+          <div class="teaching-role">
+            <h3>Research assistant · NUS</h3>
+            <span>July 2026–Present</span>
+          </div>
+        </article>
+        <article class="work-entry">
+          <div class="teaching-role">
+            <h3>Full-time teaching assistant · NUS</h3>
+            <span>2021–July 2026</span>
+          </div>
+          <ul class="courses">
+            <li><strong>CS2105:</strong> Introduction to Computer Networks</li>
+            <li><strong>CS2100:</strong> Computer Organisation</li>
+          </ul>
+          <div class="teaching-notes">
+            <p>Average teaching evaluation score: <strong>4.8 / 5</strong> <span class="benchmark">(School average: 4.2 / 5)</span></p>
+          </div>
+        </article>
       </section>
 
       <section id="awards" aria-labelledby="awards-title">
